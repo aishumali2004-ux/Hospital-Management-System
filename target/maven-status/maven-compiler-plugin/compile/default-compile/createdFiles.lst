@@ -1,0 +1,10 @@
+com\nt\entity\Appointment.class
+com\nt\repository\PatientRepository.class
+com\nt\entity\Doctor.class
+com\nt\service\DoctorService.class
+com\nt\service\impl\DoctorServiceImpl.class
+com\nt\entity\Patient.class
+com\nt\repository\AppointmentRepository.class
+com\nt\HospitalManagementApplication.class
+com\nt\controller\DoctorController.class
+com\nt\repository\DoctorRepository.class
